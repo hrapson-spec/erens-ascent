@@ -1,0 +1,17 @@
+res://scenes/enemies/marleyans/marleyan_scout.tscn::e6666452913a5ea5ba055aa2e442b3bc::1773494991::res://.godot/exported/133200997/export-5e3b87f3bc5c8e3447adef3c29d41bd5-marleyan_scout.scn
+res://scenes/enemies/titans/abnormal_titan.tscn::2bc0e195f72f90995078046fb61a34a2::1773495022::res://.godot/exported/133200997/export-1ee71df6772ccf7bf760f81eddff3594-abnormal_titan.scn
+res://scenes/enemies/titans/colossal_titan.tscn::57e9c7554699207e6d34402544ca1cd0::1773512063::res://.godot/exported/133200997/export-610c91993c292588eeb6c772f99ea26d-colossal_titan.scn
+res://scenes/enemies/titans/pure_titan.tscn::e96076fd246e905ec74f750221d189ca::1773495016::res://.godot/exported/133200997/export-e202c0c8f0926b55fbd3b0fda4f97f33-pure_titan.scn
+res://scenes/mountain_level/mountain_level.tscn::6102cd6c253bd0e3c2ef8d1f669caef7::1773510639::res://.godot/exported/133200997/export-bde272a040bd3edb7c2274d6037c0888-mountain_level.scn
+res://scenes/player/odm_anchor.tscn::e0dfa881e5a61914c2e81b9881cc0ed3::1773500801::res://.godot/exported/133200997/export-0f4cead74c745499cf109d5bcde5b7ce-odm_anchor.scn
+res://scenes/player/player.tscn::e59abe2d9794952c33e0250889994576::1773500816::res://.godot/exported/133200997/export-c2c62cb8c73458cd122faf659769dc80-player.scn
+res://scenes/title_screen/title_screen.tscn::365a4023a043a7880e005ddb700896d8::1773500868::res://.godot/exported/133200997/export-60f32e4bc928770b36beb92212940380-title_screen.scn
+res://scenes/ui/death_screen.tscn::350e218da6d938995e5b9d30594d360a::1773500912::res://.godot/exported/133200997/export-be141c6a00f314be906c0495b1235c9a-death_screen.scn
+res://scenes/ui/game_hud.tscn::c5c3872695faa4c4d1a6b5bf28d77af6::1773510232::res://.godot/exported/133200997/export-60030ad639890a3d8c4bad3ffdd69de9-game_hud.scn
+res://scenes/ui/pause_menu.tscn::58a0f1a5afd2a7f5ebd7fe9632ed78bb::1773510177::res://.godot/exported/133200997/export-14114c379f76b1c04097459e2387a1e6-pause_menu.scn
+res://scenes/ui/screen_fade.tscn::f540d5dbf2064d54e1a42236a273222d::1773500829::res://.godot/exported/133200997/export-58c65d3f577a126d1df12d8dd0419fbd-screen_fade.scn
+res://scenes/zones/zone_1/zone_1.tscn::8545574d0fd6219b0cfc82684d56af3c::1773510637::res://.godot/exported/133200997/export-67c0a63d2410f3ced6ea6b39c3f80764-zone_1.scn
+res://scenes/zones/zone_2/zone_2.tscn::f8dc79f97143d1ebb229a0f69d351e08::1773511453::res://.godot/exported/133200997/export-f4cc339476f1e6030c294e761b928e40-zone_2.scn
+res://scenes/zones/zone_3/zone_3.tscn::519dcd09b3b6541f92be457e9dde37f1::1773511471::res://.godot/exported/133200997/export-34707fec893c23639ce37e35f951de77-zone_3.scn
+res://scenes/zones/zone_4/zone_4.tscn::45739c132a86734fdce5cd856b67d403::1773511471::res://.godot/exported/133200997/export-3a1d65582a853eca35a0e249614e8a88-zone_4.scn
+res://scenes/zones/zone_5/zone_5.tscn::17f90f106b8578990f939a6f890c9b06::1773512059::res://.godot/exported/133200997/export-20b96216f761b32215cff0ebdd416656-zone_5.scn
