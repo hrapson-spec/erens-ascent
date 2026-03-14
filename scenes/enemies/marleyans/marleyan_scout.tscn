@@ -1,0 +1,44 @@
+[gd_scene load_steps=6 format=3 uid="uid://c6ms1c0ut003"]
+
+[ext_resource type="Script" path="res://scripts/enemies/marleyan_scout.gd" id="1_scout"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_body"]
+radius = 0.3
+height = 1.8
+
+[sub_resource type="BoxMesh" id="BoxMesh_body"]
+size = Vector3(0.5, 1.8, 0.35)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_marleyan"]
+albedo_color = Color(0.35, 0.38, 0.3, 1)
+roughness = 0.8
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_rifle"]
+top_radius = 0.02
+bottom_radius = 0.02
+height = 0.8
+
+[node name="MarleyanScout" type="CharacterBody3D"]
+collision_layer = 8
+collision_mask = 3
+script = ExtResource("1_scout")
+health = 2
+has_rifle = true
+ammo = 5
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9, 0)
+shape = SubResource("CapsuleShape3D_body")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9, 0)
+mesh = SubResource("BoxMesh_body")
+surface_material_override/0 = SubResource("StandardMaterial3D_marleyan")
+
+[node name="RifleVisual" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 0.25, 1.2, -0.15)
+mesh = SubResource("CylinderMesh_rifle")
+
+[node name="RayCast3D" type="RayCast3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0)
+target_position = Vector3(0, 0, -30)

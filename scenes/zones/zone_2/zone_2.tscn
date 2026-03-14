@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://czone2scene0001"]
+
+[ext_resource type="Script" path="res://scripts/zones/zone_2.gd" id="1_zone2"]
+
+[node name="Zone2" type="Node3D"]
+script = ExtResource("1_zone2")

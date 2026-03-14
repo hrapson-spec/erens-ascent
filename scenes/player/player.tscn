@@ -1,0 +1,78 @@
+[gd_scene load_steps=7 format=3 uid="uid://b1k2m3n4o5p6q7"]
+
+[ext_resource type="Script" path="res://scripts/player/player_controller.gd" id="1_player"]
+[ext_resource type="Script" path="res://scripts/climbing/climbing_system.gd" id="2_climbing"]
+[ext_resource type="Script" path="res://scripts/odm/odm_system.gd" id="3_odm"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_col"]
+radius = 0.4
+height = 1.8
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_vis"]
+radius = 0.4
+height = 1.8
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_eren"]
+albedo_color = Color(0.35, 0.25, 0.15, 1.0)
+
+[node name="Player" type="CharacterBody3D"]
+collision_layer = 1
+collision_mask = 55
+script = ExtResource("1_player")
+max_health = 10
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9, 0)
+shape = SubResource("CapsuleShape3D_col")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9, 0)
+mesh = SubResource("CapsuleMesh_vis")
+surface_material_override/0 = SubResource("StandardMaterial3D_eren")
+
+[node name="SpringArm3D" type="SpringArm3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5, 1.5, 0)
+spring_length = 2.5
+collision_mask = 6
+
+[node name="Camera3D" type="Camera3D" parent="SpringArm3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.3, 0)
+current = true
+fov = 70.0
+
+[node name="GrappleRay" type="RayCast3D" parent="SpringArm3D/Camera3D"]
+target_position = Vector3(0, 0, -30)
+collision_mask = 32
+enabled = true
+
+[node name="ClimbingSystem" type="Node3D" parent="."]
+script = ExtResource("2_climbing")
+
+[node name="RayCastForward" type="RayCast3D" parent="ClimbingSystem"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.0, 0)
+target_position = Vector3(0, 0, -1)
+collision_mask = 16
+enabled = true
+
+[node name="RayCastLeft" type="RayCast3D" parent="ClimbingSystem"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.0, 0)
+target_position = Vector3(-1, 0, 0)
+collision_mask = 16
+enabled = true
+
+[node name="RayCastRight" type="RayCast3D" parent="ClimbingSystem"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.0, 0)
+target_position = Vector3(1, 0, 0)
+collision_mask = 16
+enabled = true
+
+[node name="RayCastUp" type="RayCast3D" parent="ClimbingSystem"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.6, 0)
+target_position = Vector3(0, 0, -1)
+collision_mask = 16
+enabled = true
+
+[node name="ODMSystem" type="Node3D" parent="."]
+script = ExtResource("3_odm")
+
+[node name="GrappleLine" type="MeshInstance3D" parent="."]

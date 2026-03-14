@@ -1,0 +1,32 @@
+[gd_scene load_steps=5 format=3 uid="uid://c8a9b0c1d2e3f4"]
+
+[ext_resource type="Script" path="res://scripts/odm/anchor_point.gd" id="1_anchor"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_col"]
+radius = 0.3
+
+[sub_resource type="SphereMesh" id="SphereMesh_vis"]
+radius = 0.15
+height = 0.3
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_metal"]
+albedo_color = Color(0.7, 0.7, 0.75, 1.0)
+metallic = 0.9
+roughness = 0.3
+
+[node name="ODMAnchor" type="StaticBody3D"]
+collision_layer = 32
+collision_mask = 0
+script = ExtResource("1_anchor")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("SphereShape3D_col")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+mesh = SubResource("SphereMesh_vis")
+surface_material_override/0 = SubResource("StandardMaterial3D_metal")
+
+[node name="OmniLight3D" type="OmniLight3D" parent="."]
+light_color = Color(1.0, 0.9, 0.7, 1.0)
+light_energy = 0.3
+omni_range = 2.0
